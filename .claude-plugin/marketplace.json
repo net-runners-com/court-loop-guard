@@ -1,0 +1,16 @@
+{
+  "name": "court-loop-guard",
+  "owner": {
+    "name": "net-runners-com"
+  },
+  "metadata": {
+    "description": "Guard hook that stops the Opus 4.8 malformed tool-call loop."
+  },
+  "plugins": [
+    {
+      "name": "court-loop-guard",
+      "source": "./",
+      "description": "Prevents the Opus 4.8 malformed tool-call loop (the \"court-loop\") by injecting a UserPromptSubmit guard reminder before every turn."
+    }
+  ]
+}
